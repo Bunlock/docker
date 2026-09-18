@@ -1,0 +1,8 @@
+.env
+.local-backups/
+dist/
+node_modules/
+npm-debug.log*
+rendered-compose.yaml
+test-results/
+coverage/

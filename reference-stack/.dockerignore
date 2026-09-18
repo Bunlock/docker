@@ -1,0 +1,13 @@
+.dockerignore
+.env
+.git
+.gitignore
+.local-backups
+Dockerfile*
+README.md
+compose*.y*ml
+dist
+node_modules
+npm-debug.log*
+test-results
+coverage
